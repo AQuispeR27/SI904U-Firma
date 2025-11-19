@@ -20,7 +20,7 @@ if not exist "target\pdf-signer.jar" (
 echo [INFO] Ejecutando aplicación de firma digital...
 echo.
 
-java -jar target\pdf-signer.jar
+java -jar ..\target\pdf-signer-1.0.jar
 
 echo.
 pause
